@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Dedicated Analytics Nodes](https://mongodb.com)**  
-
-  Dedicated, non-electable replica set nodes in MongoDB Atlas isolated specifically for heavy BI queries, aggregation pipelines, and reporting workloads without impacting primary OLTP latency.
-
-
-
-- **[ClickHouse Cloud](https://clickhouse.com)**  
-
-  Serverless, cloud-native OLAP database service separating storage and compute to deliver sub-second analytical aggregations over petabytes of streaming and batch data.
-
-
-
-- **[Snowflake](https://snowflake.com)**  
-
-  Cloud data platform utilizing independent, auto-scaling Virtual Warehouses (dedicated MPP compute clusters) to isolate BI, ETL, and data science workloads over shared storage.
-
-
-
-- **[Google BigQuery](https://google.com)**  
-
-  Serverless, petabyte-scale enterprise data warehouse offering dedicated slot reservations and workload isolation for high-concurrency BI and ML analytics.
-
-
-
-- **[Amazon Redshift](https://amazon.com)**  
-
-  Cloud-native MPP data warehouse supporting RA3 nodes with managed storage and Concurrency Scaling clusters to isolate unpredictable analytical read workloads.
-
-
-
-- **[Firebolt](https://firebolt.io)**  
-
-  Cloud data warehouse engineered for sub-second, customer-facing analytics using decoupled engines, sparse indexing, and vectorized query execution.
-
-
-
-- **[Rockset (OpenAI / Real-Time Indexing)](https://rockset.com)**  
-
-  Real-time search and analytics cloud engine built on Converged Indexing (row, column, and inverted indexes) for millisecond-latency analytical queries over live operational streams.
-
-
-
-- **[Tinybird](https://tinybird.co)**  
-
-  Real-time data platform built on ClickHouse that lets developers ingest high-velocity event streams and expose low-latency analytical SQL queries as instant REST APIs.
-
-
-
-- **[MotherDuck](https://motherduck.com)**  
-
-  Serverless cloud analytics platform powered by DuckDB enabling hybrid local-and-cloud SQL execution with dedicated per-user analytical compute instances.
-
-
-
-- **[StarRocks Cloud (CelerData)](https://celerdata.com)**  
-
-  Managed cloud lakehouse analytics platform built on StarRocks delivering low-latency, high-concurrency multi-table joins directly on Apache Iceberg, Hudi, and Delta Lake.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google BigQuery](https://google.com)** | Serverless, petabyte-scale enterprise data warehouse offering dedicated slot reservations and workload isolation for high-concurrency BI and ML analytics. | $6.25 per TiB scanned (on-demand) | Free forever: 1 TiB/month query processing + 10 GiB/month active storage | ~$3.22T–$3.54T market cap (~$471.1B TTM revenue) |
+| **[Amazon Redshift](https://amazon.com)** | Cloud-native MPP data warehouse supporting RA3 nodes with managed storage and Concurrency Scaling clusters to isolate unpredictable analytical read workloads. | $0.25/hr (`dc2.large` provisioned) or $1.50/hr min (4 RPUs Serverless at $0.375/RPU-hr) | 90-day free trial with $300 Serverless credits (or 750 hrs/mo `dc2.large` for 2 months) | ~$2.71T market cap (~$797.5B TTM revenue) |
+| **[Rockset (OpenAI / Real-Time Indexing)](https://rockset.com)** | Real-time search and analytics cloud engine built on Converged Indexing (row, column, and inverted indexes) for millisecond-latency analytical queries over live operational streams. | Discontinued as standalone SaaS (acquired by OpenAI in June 2024; internalized) | No public free tier or trial (standalone service sunsetted) | ~$1.25T valuation (~$35B–$40B+ est. annual revenue) |
+| **[Snowflake](https://snowflake.com)** | Cloud data platform utilizing independent, auto-scaling Virtual Warehouses (dedicated MPP compute clusters) to isolate BI, ETL, and data science workloads over shared storage. | $2.00 per credit (Standard Edition on-demand, AWS US East) | 30-day free trial with $400 in usage credits (no credit card required) | ~$94B–$99B market cap (~$4.68B FY26 revenue) |
+| **[ClickHouse Cloud](https://clickhouse.com)** | Serverless, cloud-native OLAP database service separating storage and compute to deliver sub-second analytical aggregations over petabytes of streaming and batch data. | ~$44–$50+/month (Basic Tier, usage-based scaling to zero) | 30-day free trial with $300 in usage credits | $25B valuation (Series E, Dec 2026) |
+| **[MongoDB Atlas Dedicated Analytics Nodes](https://mongodb.com)** | Dedicated, non-electable replica set nodes in MongoDB Atlas isolated specifically for heavy BI queries, aggregation pipelines, and reporting workloads without impacting primary OLTP latency. | ~$8–$30/month (Flex Tier) or $0.08/hr (~$58/month, Dedicated M10+) | Free forever (M0): 512 MB storage, shared RAM/vCPU, 500 connections, 100 ops/sec | ~$20.7B–$21.2B market cap (~$2.46B FY26 revenue) |
+| **[MotherDuck](https://motherduck.com)** | Serverless cloud analytics platform powered by DuckDB enabling hybrid local-and-cloud SQL execution with dedicated per-user analytical compute instances. | $250/month base (Business Plan) | Free forever (Lite): 3 users, 10 GB storage, 10 compute hours/month | ~$400M+ valuation (Series B+) |
+| **[StarRocks Cloud (CelerData)](https://celerdata.com)** | Managed cloud lakehouse analytics platform built on StarRocks delivering low-latency, high-concurrency multi-table joins directly on Apache Iceberg, Hudi, and Delta Lake. | Usage-based CCU billing (CelerData Cloud Units via AWS Marketplace) | Free forever Developer Tier (1 FE + 1 BE node) + 30-day unlimited-node free trial | ~$250M–$500M valuation (Series B, Jun 2026) |
+| **[Tinybird](https://tinybird.co)** | Real-time data platform built on ClickHouse that lets developers ingest high-velocity event streams and expose low-latency analytical SQL queries as instant REST APIs. | ~$25/month (Developer Plan, 3 vCPUs, 25 GB storage) | Free forever: 0.5 vCPU, 300 vCPU hrs/mo, 10 GB storage, 1,000 req/day, 10 QPS | ~$240M valuation (Series B) |
+| **[Firebolt](https://firebolt.io)** | Cloud data warehouse engineered for sub-second, customer-facing analytics using decoupled engines, sparse indexing, and vectorized query execution. | $1.00/hour compute + $0.0264/GB-month storage (per-second billing) | Free trial with $200 in usage credits (no permanent free tier) | ~$164M acquisition price by MongoDB (Nov 2026; peak $1.4B in 2022) |
 
 
 
