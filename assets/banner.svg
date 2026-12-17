@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021" />
+      <stop offset="50%" stop-color="#111936" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.5" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="110;150;110" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;910;980" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="210;170;210" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Background Analytical Bars (Right Side, Low Opacity) -->
+  <g opacity="0.22" fill="url(#accentGrad)">
+    <rect x="920" y="180" width="16" height="90" rx="4">
+      <animate attributeName="height" values="60;110;60" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="y" values="210;160;210" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="948" y="140" width="16" height="130" rx="4">
+      <animate attributeName="height" values="130;75;130" dur="2.7s" repeatCount="indefinite" />
+      <animate attributeName="y" values="140;195;140" dur="2.7s" repeatCount="indefinite" />
+    </rect>
+    <rect x="976" y="160" width="16" height="110" rx="4">
+      <animate attributeName="height" values="90;140;90" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="180;130;180" dur="3.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1004" y="120" width="16" height="150" rx="4">
+      <animate attributeName="height" values="150;95;150" dur="2.9s" repeatCount="indefinite" />
+      <animate attributeName="y" values="120;175;120" dur="2.9s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1032" y="150" width="16" height="120" rx="4">
+      <animate attributeName="height" values="80;135;80" dur="3.4s" repeatCount="indefinite" />
+      <animate attributeName="y" values="190;135;190" dur="3.4s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Animated Data Flow Pulse Line -->
+  <path d="M 60 270 Q 350 230 600 265 T 1140 250" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" values="0;-64" dur="3s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="64" y="58" width="210" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.6" />
+    <text x="169" y="77" font-size="13" font-weight="600" fill="#38bdf8" text-anchor="middle" letter-spacing="0.8">OLAP • HTAP • ANALYTICS</text>
+
+    <text x="64" y="138" font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Dedicated Analytical
+    </text>
+    <text x="64" y="186" font-size="40" font-weight="800" fill="url(#accentGrad)" letter-spacing="-0.5">
+      Workload Nodes
+    </text>
+    <text x="64" y="228" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated Ecosystem of OLAP Compute Nodes, Read Replicas &amp; Real-Time Engines
+    </text>
+  </g>
+</svg>
