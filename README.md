@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Dedicated-Analytical-Workload-Nodes/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Dedicated-Analytical-Workload-Nodes?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Dedicated-Analytical-Workload-Nodes/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Dedicated-Analytical-Workload-Nodes?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Dedicated-Analytical-Workload-Nodes/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -57,87 +57,87 @@ The global cloud data warehouse and dedicated analytical workload market is esti
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Flagship open-source column-oriented OLAP database management system built in C++ featuring vectorized query execution, SIMD acceleration, and extreme compression for real-time analytics.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Fast, embeddable, zero-dependency in-process OLAP database management system featuring a vectorized execution engine for local analytical nodes and Parquet/S3 querying.
 
-- **[Polars](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   Lightning-fast DataFrame library and query engine written in Rust on top of Apache Arrow, enabling multi-threaded, lazy-evaluated analytical workloads on single nodes.
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   Open-source time-series and analytical SQL database built on PostgreSQL featuring automatic hypertable partitioning, continuous aggregates, and columnar compression.
 
-- **[Cube (Cube Core)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (Cube Core)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Open-source semantic layer and pre-aggregation caching engine sitting in front of analytical nodes to accelerate BI queries and enforce consistent metrics across tools.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   Fast, cost-effective open-source time-series database and monitoring analytical node capable of ingesting and querying millions of metrics per second with minimal RAM.
 
-- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   High-throughput open-source time-series and analytical database built in Java and zero-GC C++ using column-oriented storage and SIMD instructions for ultra-fast ingestion and SQL queries.
 
-- **[Apache Arrow / Flight SQL](https://github.com/apache/arrow)** [![GitHub stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
+- **[Apache Arrow / Flight SQL](https://github.com/apache/arrow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/arrow?style=social&color=white)](https://github.com/apache/arrow/stargazers)  
   Cross-language in-memory columnar format and Flight SQL wire protocol for transferring analytical result sets between dedicated compute nodes and BI clients without serialization bottlenecks.
 
-- **[Presto (PrestoDB)](https://github.com/prestodb/presto)** [![GitHub stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
+- **[Presto (PrestoDB)](https://github.com/prestodb/presto)** [![GitHub_Stars](https://img.shields.io/github/stars/prestodb/presto?style=social&color=white)](https://github.com/prestodb/presto/stargazers)  
   Open-source distributed SQL query engine originated at Meta for running interactive analytical workloads at petabyte scale across decoupled storage systems.
 
-- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   Easy-to-operate, high-concurrency open-source MPP real-time data warehouse supporting sub-second point lookups, complex joins, and federated lakehouse querying.
 
-- **[Apache Druid](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+- **[Apache Druid](https://github.com/apache/druid)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
   Distributed, real-time analytical data store designed for sub-second OLAP queries, time-series slicing and dicing, and high-concurrency user-facing dashboards over Kafka and object stores.
 
-- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub_Stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
   Distributed, high-concurrency MPP SQL query engine designed to run fast interactive analytical queries across heterogeneous data lakes (Iceberg, Delta, Hive) and operational databases.
 
-- **[Citus (PostgreSQL Distributed)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (PostgreSQL Distributed)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   Open-source PostgreSQL extension that transforms Postgres into a distributed MPP database by sharding tables across worker nodes for parallel analytical aggregations.
 
-- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   High-performance open-source MPP analytical database with a native vectorized engine, cost-based optimizer (CBO), and real-time primary-key updates for sub-second OLAP and lakehouse queries.
 
-- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
+- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub_Stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
   Fast open-source C++ search and columnar analytical engine serving as a lightweight alternative to Elasticsearch for log and event analytics.
 
-- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub_Stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
   Cloud-native open-source search and log analytics engine written in Rust designed to execute sub-second queries directly on Amazon S3 and object storage.
 
-- **[OceanBase](https://github.com/oceanbase/oceanbase)** [![GitHub stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=social&color=white)](https://github.com/oceanbase/oceanbase/stargazers)  
+- **[OceanBase](https://github.com/oceanbase/oceanbase)** [![GitHub_Stars](https://img.shields.io/github/stars/oceanbase/oceanbase?style=social&color=white)](https://github.com/oceanbase/oceanbase/stargazers)  
   Enterprise-grade open-source distributed HTAP database supporting both high-concurrency OLTP and isolated OLAP analytical workloads within a single cluster.
 
-- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
+- **[Apache DataFusion](https://github.com/apache/datafusion)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/datafusion?style=social&color=white)](https://github.com/apache/datafusion/stargazers)  
   Extensible, high-performance open-source query execution framework written in Rust using Apache Arrow's in-memory columnar format to build custom analytical compute nodes.
 
-- **[pg_analytics / ParadeDB](https://github.com/paradedb/paradedb)** [![GitHub stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
+- **[pg_analytics / ParadeDB](https://github.com/paradedb/paradedb)** [![GitHub_Stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
   Open-source PostgreSQL extension powered by Rust, Tantivy, and Apache DataFusion that transforms Postgres read replicas into dedicated search and analytical OLAP nodes.
 
-- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub_Stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
   Cloud-native, distributed open-source time-series and analytical database written in Rust supporting SQL, PromQL, and object-storage-backed compute nodes.
 
-- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   Real-time distributed OLAP datastore originally created at LinkedIn using Star-Tree and inverted indexes to serve ultra-low-latency, high-QPS user-facing analytics.
 
-- **[Velox (Meta)](https://github.com/facebookincubator/velox)** [![GitHub stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social&color=white)](https://github.com/facebookincubator/velox/stargazers)  
+- **[Velox (Meta)](https://github.com/facebookincubator/velox)** [![GitHub_Stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social&color=white)](https://github.com/facebookincubator/velox/stargazers)  
   Unified open-source C++ vectorized database acceleration library powering analytical execution engines in Presto, Apache Spark (Gluten), and PyTorch data pipelines.
 
-- **[Apache Kylin](https://github.com/apache/kylin)** [![GitHub stars](https://img.shields.io/github/stars/apache/kylin?style=social&color=white)](https://github.com/apache/kylin/stargazers)  
+- **[Apache Kylin](https://github.com/apache/kylin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kylin?style=social&color=white)](https://github.com/apache/kylin/stargazers)  
   Open-source distributed analytical engine providing pre-computed OLAP multidimensional cubes and sub-second SQL query responses over massive Hadoop and Spark datasets.
 
-- **[pg_duckdb](https://github.com/duckdb/pg_duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/pg_duckdb?style=social&color=white)](https://github.com/duckdb/pg_duckdb/stargazers)  
+- **[pg_duckdb](https://github.com/duckdb/pg_duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/pg_duckdb?style=social&color=white)](https://github.com/duckdb/pg_duckdb/stargazers)  
   Official open-source PostgreSQL extension embedding DuckDB's vectorized columnar engine directly inside Postgres to accelerate analytical queries on read replicas.
 
-- **[Hydra (Columnar Postgres)](https://github.com/hydradatabase/hydra)** [![GitHub stars](https://img.shields.io/github/stars/hydradatabase/hydra?style=social&color=white)](https://github.com/hydradatabase/hydra/stargazers)  
+- **[Hydra (Columnar Postgres)](https://github.com/hydradatabase/hydra)** [![GitHub_Stars](https://img.shields.io/github/stars/hydradatabase/hydra?style=social&color=white)](https://github.com/hydradatabase/hydra/stargazers)  
   Open-source PostgreSQL extension adding vectorized columnar storage and parallel analytical execution to standard Postgres instances for dedicated reporting nodes.
 
-- **[Apache Impala](https://github.com/apache/impala)** [![GitHub stars](https://img.shields.io/github/stars/apache/impala?style=social&color=white)](https://github.com/apache/impala/stargazers)  
+- **[Apache Impala](https://github.com/apache/impala)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/impala?style=social&color=white)](https://github.com/apache/impala/stargazers)  
   Native C++ MPP SQL query engine for Apache Hadoop and Apache Iceberg delivering low-latency interactive analytics.
 
-- **[MonetDB](https://github.com/MonetDB/MonetDB)** [![GitHub stars](https://img.shields.io/github/stars/MonetDB/MonetDB?style=social&color=white)](https://github.com/MonetDB/MonetDB/stargazers)  
+- **[MonetDB](https://github.com/MonetDB/MonetDB)** [![GitHub_Stars](https://img.shields.io/github/stars/MonetDB/MonetDB?style=social&color=white)](https://github.com/MonetDB/MonetDB/stargazers)  
   Pioneering open-source column-store relational database management system designed for high-speed analytical and data mining workloads.
 
 ---
@@ -168,4 +168,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, company valuations, and GitHub star counts are point-in-time estimates as of December 2026 and are subject to change. Always verify current terms on the official vendor or project websites.
+Pricing, free tier limits, company valuations, and GitHub Stars_Counts are point-in-time estimates as of December 2026 and are subject to change. Always verify current terms on the official vendor or project websites.
